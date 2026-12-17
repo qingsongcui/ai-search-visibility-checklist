@@ -11,7 +11,15 @@ It covers four steps:
 
 Every item is also in [`checklist.csv`](checklist.csv) (item, how to check, pass condition), so you can copy it into a spreadsheet and track status per site.
 
-Last reviewed: 2026-12-12.
+Last reviewed: 2026-12-16.
+
+## Install as an AI Agent Skill
+
+Install the [`ai-search-visibility-audit`](skills/ai-search-visibility-audit/SKILL.md) skill directly into compatible coding agents:
+
+```sh
+npx skills add qingsongcui/ai-search-visibility-checklist
+```
 
 ---
 
