@@ -109,8 +109,9 @@ Keep these separate from your own sample; each measures a different part of the 
 
 ---
 
-## Longer guide & free 85-page PDF
+## Longer guide, 100-site benchmark & free 85-page PDF
 
+- 100-site interactive benchmark (Dec 2026): [AI Crawlers & `llms.txt` across 100 Tech Websites](https://fieldlabskills.com/research/ai-crawler-benchmark/) ([download CSV](https://fieldlabskills.com/research/ai-crawler-benchmark/data.csv))
 - Full step-by-step GEO & technical SEO playbook: [How to do GEO and technical SEO](https://fieldlabskills.com/guides/how-to-do-geo/)
 - Free 85-page, 20-chapter PDF handbook (no email wall): [The Browser SEO & GEO Field Guide](https://fieldlabskills.com/manual/) ([direct PDF](https://fieldlabskills.com/assets/resources/the-browser-seo-field-guide.pdf))
 - Full visibility audit walkthrough with downloadable worksheet and worked example: [AI search audit: an AI visibility checklist](https://fieldlabskills.com/guides/ai-search-visibility-audit/)
