@@ -27,7 +27,7 @@ To run the crawler, `/llms.txt`, pre-release `robots.txt` diff, and single-page 
 npx -y @fieldlab/seo-mcp
 ```
 
-See [fieldlabskills.com/mcp](https://fieldlabskills.com/mcp/) for Claude Code, Cursor, and Codex JSON configs.
+See [fieldlabskills.com/mcp](https://fieldlabskills.com/mcp/) for Claude Code, Cursor, and Codex JSON configs, or follow the [How to Do GEO & Technical SEO step-by-step guide](https://fieldlabskills.com/guides/how-to-do-geo/) and download the free 85-page [Browser SEO & GEO Field Guide PDF](https://fieldlabskills.com/assets/resources/the-browser-seo-field-guide.pdf) (no email required; [manual overview](https://fieldlabskills.com/manual/)).
 
 ---
 
@@ -109,9 +109,11 @@ Keep these separate from your own sample; each measures a different part of the 
 
 ---
 
-## Longer guide
+## Longer guide & free 85-page PDF
 
-The full walkthrough, with a downloadable worksheet and a worked example of a contradicted claim, is at [AI search audit: an AI visibility checklist](https://fieldlabskills.com/guides/ai-search-visibility-audit/).
+- Full step-by-step GEO & technical SEO playbook: [How to do GEO and technical SEO](https://fieldlabskills.com/guides/how-to-do-geo/)
+- Free 85-page, 20-chapter PDF handbook (no email wall): [The Browser SEO & GEO Field Guide](https://fieldlabskills.com/manual/) ([direct PDF](https://fieldlabskills.com/assets/resources/the-browser-seo-field-guide.pdf))
+- Full visibility audit walkthrough with downloadable worksheet and worked example: [AI search audit: an AI visibility checklist](https://fieldlabskills.com/guides/ai-search-visibility-audit/)
 
 ## Contributing
 
