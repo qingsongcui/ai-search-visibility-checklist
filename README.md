@@ -11,15 +11,23 @@ It covers four steps:
 
 Every item is also in [`checklist.csv`](checklist.csv) (item, how to check, pass condition), so you can copy it into a spreadsheet and track status per site.
 
-Last reviewed: 2026-12-16.
+Last reviewed: 2026-12-30.
 
-## Install as an AI Agent Skill
+## Install as an AI Agent Skill or MCP Server
 
 Install the [`ai-search-visibility-audit`](skills/ai-search-visibility-audit/SKILL.md) skill directly into compatible coding agents:
 
 ```sh
 npx skills add qingsongcui/ai-search-visibility-checklist
 ```
+
+To run the crawler, `/llms.txt`, pre-release `robots.txt` diff, and single-page technical SEO checks deterministically inside **Claude Code, Cursor, or Codex** (6 free local tools, zero API key, MIT), add [`@fieldlab/seo-mcp`](https://github.com/qingsongcui/fieldlab-seo-mcp):
+
+```sh
+npx -y @fieldlab/seo-mcp
+```
+
+See [fieldlabskills.com/mcp](https://fieldlabskills.com/mcp/) for Claude Code, Cursor, and Codex JSON configs.
 
 ---
 

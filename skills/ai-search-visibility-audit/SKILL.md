@@ -46,5 +46,6 @@ Keep one row per prompt attempt using [`checklist.csv`](../../checklist.csv):
 ## Full reference
 
 - Checklist CSV: `checklist.csv` in this repository (`qingsongcui/ai-search-visibility-checklist`)
+- Free deterministic MCP server (Claude Code / Cursor / Codex, zero API key): `npx -y @fieldlab/seo-mcp` (`https://github.com/qingsongcui/fieldlab-seo-mcp`)
 - Full guide & worksheet: `https://fieldlabskills.com/guides/ai-search-visibility-audit/`
 - Free crawler checker: `https://fieldlabskills.com/tools/ai-crawler-checker/`
